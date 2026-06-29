@@ -1,0 +1,135 @@
+/* ── Global Reset & Typography ────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    /* background: linear-gradient(180deg, #F0F4FF 0%, #EEF2FF 100%); */
+    background: black;
+    border-right: 1px solid #E5E7EB;
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 8px;
+    margin: 2px 0;
+    transition: background 0.2s;
+}
+
+/* ── Metric Cards ────────────────────────────────────────── */
+.metric-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-left: 4px solid #3B82F6;
+    margin-bottom: 1rem;
+}
+
+.metric-card.green  { border-left-color: #10B981; }
+.metric-card.orange { border-left-color: #F59E0B; }
+.metric-card.red    { border-left-color: #EF4444; }
+.metric-card.blue   { border-left-color: #3B82F6; }
+.metric-card.purple { border-left-color: #8B5CF6; }
+
+/* ── Disease Cards ───────────────────────────────────────── */
+.disease-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.disease-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* ── Result Banners ──────────────────────────────────────── */
+.result-positive {
+    /* background: linear-gradient(135deg, #FEF2F2, #FEE2E2); */
+    background: red;
+    border: 2px solid #EF4444;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+.result-negative {
+    /* background: linear-gradient(135deg, #F0FDF4, #DCFCE7); */
+    background: rgb(0, 177, 0);
+    border: 2px solid #10B981;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+.result-medium {
+    /* background: linear-gradient(135deg, #FFFBEB, #FEF3C7); */
+    background: rgb(255, 166, 0);
+    border: 2px solid #F59E0B;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    text-align: center;
+}
+
+/* ── Hero Section ────────────────────────────────────────── */
+.hero-banner {
+    background: linear-gradient(135deg, #1E3A5F 0%, #2563EB 50%, #1E40AF 100%);
+    border-radius: 20px;
+    padding: 3rem 2.5rem;
+    color: white;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.hero-banner h1 { font-size: 2.4rem; font-weight: 700; margin: 0 0 0.5rem; }
+.hero-banner p  { font-size: 1.05rem; opacity: 0.88; margin: 0; }
+
+/* ── Section Headers ─────────────────────────────────────── */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #E5E7EB;
+}
+
+/* ── Recommendation Box ──────────────────────────────────── */
+.rec-box {
+    background: black;
+    border: 1px solid #DBEAFE;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+}
+
+/* ── Appointment Form ────────────────────────────────────── */
+.form-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.55rem 1.5rem;
+    transition: all 0.2s;
+}
+
+/* ── Progress Bar Color Override ─────────────────────────── */
+.stProgress > div > div { background: linear-gradient(90deg, #3B82F6, #2563EB); }
+
+/* ── Tab styling ─────────────────────────────────────────── */
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px 8px 0 0;
+    font-weight: 500;
+}
