@@ -239,3 +239,10 @@ Always consult a qualified healthcare professional for medical decisions.
 ## 📜 License
 
 MIT License — free to use, modify, and distribute with attribution.
+
+---
+## live working link of the app
+
+https://ai-multi-disease-prediction-system-hvrlf95gwophznvdqlyebd.streamlit.app/
+
+---
